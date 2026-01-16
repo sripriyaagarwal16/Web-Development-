@@ -1,4 +1,4 @@
-# 🚀 Complete Web Development Roadmap (Frontend + Backend)
+#  Complete Web Development Roadmap (Frontend + Backend)
 
 This repository is a **one-stop resource** for anyone who wants to learn **Full Stack Web Development** from scratch.
 
@@ -10,7 +10,7 @@ It includes:
 
 ---
 
-## 🧩 Tech Stack Covered
+##  Tech Stack Covered
 
 ### Frontend
 - HTML
@@ -32,7 +32,7 @@ It includes:
 
 ---
 
-## 📅 Week 1 – HTML (Structure of Web)
+##  Week 1 – HTML (Structure of Web)
 
 ### Topics
 - What is HTML?
@@ -279,7 +279,7 @@ It includes:
 
 ---
 
-# 🎯 Final Projects (Must Do)
+#  Final Projects (Must Do)
 - Full Stack Authentication App
 - Blog Website
 - E-commerce Backend APIs
@@ -287,13 +287,13 @@ It includes:
 
 ---
 
-## 🌟 Tip
+##  Tip
 Consistency matters more than speed.  
 Even **2–3 hours daily** can make you job-ready in a few months.
 
 ---
 
-### 💬 Need Help?
+### Need Help?
 If you want **proper guidance, notes, or mentorship**, feel free to reach out.
 
-Happy Coding! 🚀
+Happy Coding! 
