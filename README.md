@@ -28,7 +28,7 @@ It includes:
 
 ---
 
-# 🎨 FRONTEND ROADMAP (5 Weeks)
+#  FRONTEND ROADMAP (5 Weeks)
 
 ---
 
@@ -151,7 +151,7 @@ It includes:
 
 ---
 
-# ⚙️ BACKEND ROADMAP (8 Weeks)
+# BACKEND ROADMAP (8 Weeks)
 
 ---
 
@@ -293,7 +293,7 @@ Even **2–3 hours daily** can make you job-ready in a few months.
 
 ---
 
-### Need Help?
+
 If you want **proper guidance, notes, or mentorship**, feel free to reach out.
 
 Happy Coding! 
